@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume St Nafisyah Rihhadatul Aisy FR</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #111;
+      line-height: 1.5;
+    }
+
+    /* Bagian Header & Foto Profil */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 20px;
+    }
+
+    .foto-profil {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;       /* Mencegah foto melar/gepeng */
+      object-position: top;    /* Fokus ke bagian wajah/atas */
+      border-radius: 8px;      /* Ubah ke 50% jika ingin berbentuk lingkaran */
+      border: 1px solid #ddd;
+      flex-shrink: 0;
+    }
+
+    .identitas h1 {
+      margin: 0 0 4px 0;
+      font-size: 26px;
+    }
+
+    .identitas h2 {
+      margin: 0 0 10px 0;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    .kontak {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14px;
+    }
+
+    /* Bagian Konten Resume */
+    .section {
+      margin-bottom: 22px;
+    }
+
+    .section h3 {
+      font-size: 16px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #000;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+
+    .edu-item p {
+      margin: 2px 0;
+    }
+
+    /* Responsif untuk layar HP */
+    @media (max-width: 600px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .kontak {
+        list-style: none;
+        padding-left: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header: Foto Profil + Identitas -->
+  <div class="header">
+    <!-- Ganti nama file foto sesuai nama file di folder kamu -->
+    <img src="foto.jpeg" alt="Foto St Nafisyah Rihhadatul Aisy FR" class="foto-profil">
+    
+    <div class="identitas">
+      <h1>St Nafisyah Rihhadatul Aisy FR</h1>
+      <h2>MAHASISWA STMIK KHARISMA</h2>
+      <ul class="kontak">
+        <li>Makassar, South Sulawesi</li>
+        <li>st.nafisyah_26@kharisma.ac.id</li>
+        <li>082196885502</li>
+        <li>www.stnafisyah.com</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Objective -->
+  <div class="section">
+    <h3>Objective</h3>
+    <p>
+     Sebagai mahasiswa program studi Sistem Informasi di STMIK KHARISMA Makassar, 
+     saya memiliki minat besar dalam pengembangan perangkat lunak, analisis sistem,
+     dan teknologi komputasi awan (cloud computing).
+     Saya berkomitmen untuk terus mengasah keterampilan pemrograman web
+     serta pengelolaan sistem informasi melalui berbagai proyek praktis dan kolaborasi tim.
+    </p>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <h3>Education</h3>
+    <div class="edu-item">
+      <p><strong>Sep 2025 – Sekarang</strong></p>
+      <p>STMIK KHARISMA, MAKASSAR</p>
+      <p>Bachelor of Information Systems</p>
+    </div>
+  </div>
+
+</body>
+</html>
